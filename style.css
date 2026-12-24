@@ -1,0 +1,36 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: #f4f5f7; color: #111; }
+header { background: #1f4e9a; color: #fff; padding: calc(env(safe-area-inset-top) + 10px) 14px 10px; }
+h1 { font-size: 18px; margin: 0; }
+main { padding: 12px; max-width: 700px; margin: auto; padding-bottom: 60px; }
+.card { background: #fff; border-radius: 12px; padding: 12px; margin-bottom: 12px; box-shadow: 0 1px 3px #0002; }
+button, .btn { font-size: 16px; padding: 10px 14px; border: 0; border-radius: 8px; background: #1f4e9a; color: #fff; margin: 3px; display: inline-block; }
+button.sub, .btn.sub { background: #e3e8f0; color: #123; }
+button.danger { background: #b3261e; }
+input, select, textarea { font-size: 16px; padding: 8px; border: 1px solid #bbb; border-radius: 8px; max-width: 100%; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td, th { border-bottom: 1px solid #ddd; padding: 6px 4px; text-align: left; }
+.keyrow { display: flex; align-items: center; gap: 4px; margin: 3px 0; }
+.keyrow b { width: 34px; text-align: right; }
+.keyrow button { padding: 6px 0; width: 34px; margin: 0; }
+.keyrow input { flex: 1; min-width: 60px; }
+.cam { position: relative; background: #000; border-radius: 10px; overflow: hidden; }
+.cam video { display: block; width: 100%; }
+.cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#status { font-weight: 600; min-height: 1.4em; }
+.warn { color: #b25000; }
+.paper-img { width: 100%; border: 1px solid #ccc; }
+.name-img { height: 22px; border: 1px solid #ddd; }
+.name-img.big { height: auto; width: 100%; max-width: 340px; }
+.score { margin: 0 0 8px; text-align: center; }
+.keyrow input[data-k] { min-width: 40px; width: 40px; }
+.keyrow input.pt { flex: 0 0 54px; min-width: 0; padding: 8px 4px; }
+#print { display: none; }
+@media print {
+  @page { size: A4; margin: 0; }
+  body { background: #fff; }
+  header, main { display: none; }
+  #print { display: block; }
+  #print svg { width: 210mm; height: 296.9mm; display: block; }
+}
